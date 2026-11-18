@@ -124,6 +124,7 @@ const InvoiceList = () => {
     const clientName = inv.dealer ? inv.dealer.name : (inv.customerName || 'Walk-in Customer');
     const clientMobile = inv.dealer ? (inv.dealer.mobilePhoneNo || 'N/A') : (inv.customerMobile || 'N/A');
     const clientAddress = inv.dealer ? (inv.dealer.address || 'N/A') : 'Counter Sale';
+    
 
     const itemRows = inv.items.map((item, idx) => `
       <tr style="border-bottom: 1px solid #f1f5f9; page-break-inside: avoid;">
@@ -184,8 +185,10 @@ const InvoiceList = () => {
             <div class="header">
               <div class="logo-area">
                 <div class="logo-placeholder">SG</div>
+                
                 <div>
                   <h1 class="company-title">${companyData.name || "Company Name"}</h1>
+                  <p style="margin:4px 0; font-size:12px; color:#64748b;">Partner Organization: Ampex Laboratories Ltd</p>
                   <p class="company-sub">${companyData.address.line1 || "Address"}, ${companyData.address.city || "City"}, ${companyData.address.country || "Country"} </br>
                                   Phone: ${companyData.phone || "Phone Number"}</br>
                                   Email: ${companyData.email || "Email Address"} </br> Website: ${companyData.website || "Website URL"}</p>
@@ -353,6 +356,7 @@ const InvoiceList = () => {
                 <div class="logo-placeholder">SG</div>
                 <div>
                     <h1 class="company-title">${companyData.name || "Company Name"}</h1>
+                    <p style="margin:4px 0; font-size:12px; color:#64748b;">Partner Organization: Ampex Laboratories Ltd</p>
                     <p class="company-sub">${companyData.address.line1 || "Address"}, ${companyData.address.city || "City"}, ${companyData.address.country || "Country"} </br>
                       Phone: ${companyData.phone || "Phone Number"}</br>
                       Email: ${companyData.email || "Email Address"} </br> Website: ${companyData.website || "Website URL"}</p>
