@@ -592,8 +592,8 @@ const handleFormPrintChallan = (savedInvoiceData) => {
       .join(", ");
 
     const sisterName = activeSister?.name || activeSister?.legalName || "Ampex Laboratories Ltd";
-    const rawIndustry = activeSister?.industry || companyProfile.industry || "Manufacturing";
-    const sisterIndustry = rawIndustry.replace(/Manufacturin$/i, "Manufacturing");
+    const rawIndustry = activeSister?.industry || companyProfile.industry || "Manufacture By";
+    const sisterIndustry = rawIndustry.replace(/Manufacturin$/i, "Manufacture By");
     const sisterPhone = activeSister?.phone || "";
     const sisterEmail = activeSister?.email || "";
     const sisterLogo = resolveAssetUrl(activeSister?.logoUrl || "");
@@ -1148,7 +1148,7 @@ const handleFormPrint = (passedData) => {
 
     // ডান কলাম: Sister Concern (Ampex Laboratories Ltd)
     const sisterName = activeSister?.name || activeSister?.legalName || "Ampex Laboratories Ltd";
-    const sisterIndustry = activeSister?.industry || companyProfile.industry || "Manufacturing";
+    const sisterIndustry = activeSister?.industry || companyProfile.industry || "Manufacture By";
     const sisterPhone = activeSister?.phone || "";
     const sisterEmail = activeSister?.email || "";
     const sisterLogo = resolveAssetUrl(activeSister?.logoUrl || "");

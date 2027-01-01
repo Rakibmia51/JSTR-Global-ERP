@@ -627,8 +627,8 @@ const RANK_MAP = {
 };
 
 const SALES_SHARE_CONFIG = {
-  "BOM": 0.01, "ED": 0.005, "NSM": 0.01, "SM": 0.005,
-  "SDSM": 0.01, "DSM": 0.05, "RSM": 0.01, "AM": 0
+  "BOM": 0.01, "ED": 0.01, "NSM": 0.01, "SM": 0.01,
+  "SDSM": 0.01, "DSM": 0.05, "RSM": 0, "AM": 0
 };
 
 const ELIGIBLE_POOL_POSITIONS = ["RSM", "DSM", "SDSM", "SM", "NSM", "ED", "BOM"];
@@ -2230,7 +2230,7 @@ const getMyMonthlySalarySheet = async (req, res) => {
     const poolCounters = savedLedger.meta?.poolCounters || { RSM: 0, DSM: 5, SDSM: 1, SM: 1, NSM: 1, ED: 0, BOM: 0 };
     const userEarnedPools = myData?.earnedPools || [];
 
-    const POOL_PERCENTAGES = { "RSM": 0.01, "DSM": 0.05, "SDSM": 0.01, "SM": 0.005, "NSM": 0.01, "ED": 0.005, "BOM": 0.01 };
+    const POOL_PERCENTAGES = {"DSM": 0.05, "SDSM": 0.01, "SM": 0.01, "NSM": 0.01, "ED": 0.01, "BOM": 0.01 }; // "RSM": 0.01, Removed Kora hoiche 01/01/2027  ref: Shihab vai
     const companyShareLogs = [];
     const poolCalculationSteps = [`📊 কোম্পানির মোট মাসিক বিক্রয় (Global Volume): ৳${totalCompanySales.toLocaleString()}`];
     let verifiedTotalPoolBonus = 0;
